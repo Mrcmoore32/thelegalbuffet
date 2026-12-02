@@ -188,7 +188,7 @@ h3 { font-size: 1.25rem; font-weight: 600; margin-bottom: .5rem; }
 .btn-ghost { background: transparent; color: var(--ink); border-color: var(--line); }
 .btn-ghost:hover { border-color: var(--ink); color: var(--ink); background: #fff; }
 
-/* ---------- follow strip (homepage, below hero) ---------- */
+/* ---------- follow strip (homepage, inside hero under state picker) ---------- */
 .follow-strip {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
   gap: .6rem .9rem; padding: 1.1rem var(--pad); text-align: center;
@@ -198,6 +198,12 @@ h3 { font-size: 1.25rem; font-weight: 600; margin-bottom: .5rem; }
   color: var(--ink); margin-right: .2rem;
 }
 .follow-strip .follow-btn { padding: .6rem 1.25rem; font-size: .95rem; border-radius: 999px; }
+/* On the navy hero the strip needs light-on-dark treatment: gold label and
+   gold pills with navy text — the same CTA pairing as the "Go" button above. */
+.hero .follow-strip { padding: 1rem 0 .4rem; }
+.hero .follow-label { color: var(--gold); }
+.hero .follow-strip .follow-btn { background: var(--gold); color: #16233f; }
+.hero .follow-strip .follow-btn:hover { background: #e8ba5d; color: #16233f; }
 
 /* ---------- topic cards ---------- */
 .topics-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.1rem; }
