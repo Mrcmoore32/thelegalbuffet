@@ -361,7 +361,7 @@
   if (!main) return;
   var bar = document.createElement("div");
   bar.className = "action-plan-bar";
-  bar.innerHTML = '<p><strong>My action plan:</strong> tick the steps that apply to you, then print just your plan. Nothing is saved or sent.</p><button type="button" class="btn btn-primary action-plan-print-btn">Print my action plan (checked steps only)</button><p class="action-plan-msg" hidden>Tick at least one step first, then print.</p>';
+  bar.innerHTML = '<p><strong>My action plan:</strong> tick the steps that apply to you further down this page, then print just your plan. Nothing is saved or sent.</p><button type="button" class="btn btn-primary action-plan-print-btn">Print my action plan (checked steps only)</button><p class="action-plan-msg" hidden>Tick at least one step below first, then print.</p>';
   var anchor = main.querySelector(".deadline-notice") || main.querySelector(".page-head") || main.firstChild;
   if (anchor && anchor.parentNode) { anchor.parentNode.insertBefore(bar, anchor.nextSibling); }
   else { main.insertBefore(bar, main.firstChild); }
