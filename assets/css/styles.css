@@ -191,13 +191,13 @@ h3 { font-size: 1.25rem; font-weight: 600; margin-bottom: .5rem; }
 /* ---------- follow strip (homepage, inside hero under state picker) ---------- */
 .follow-strip {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
-  gap: .6rem .9rem; padding: 1.1rem var(--pad); text-align: center;
+  gap: .55rem .7rem; padding: 1.1rem var(--pad); text-align: center;
 }
 .follow-label {
   font-size: .8rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
   color: var(--ink); margin-right: .2rem;
 }
-.follow-strip .follow-btn { padding: .6rem 1.25rem; font-size: .95rem; border-radius: 999px; }
+.follow-strip .follow-btn { padding: .55rem 1.05rem; font-size: .95rem; border-radius: 999px; }
 /* On the navy hero the strip needs light-on-dark treatment: gold label and
    gold pills with navy text — the same CTA pairing as the "Go" button above. */
 .hero .follow-strip { padding: 1rem 0 .4rem; }
