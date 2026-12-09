@@ -205,6 +205,34 @@ h3 { font-size: 1.25rem; font-weight: 600; margin-bottom: .5rem; }
 .hero .follow-strip .follow-btn { background: var(--gold); color: #16233f; }
 .hero .follow-strip .follow-btn:hover { background: #e8ba5d; color: #16233f; }
 
+/* ---------- category tiles (homepage hero, preview) ---------- */
+.category-tiles { margin: 1.5rem 0 .6rem; }
+.category-tiles h2 {
+  color: #fff; text-align: center; font-size: 1.45rem; margin: 0 0 1rem;
+}
+.category-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem;
+}
+.category-grid .category-tile {
+  background: var(--paper); border-radius: var(--radius-sm);
+  padding: 1.05rem 1rem; gap: .35rem; text-align: left;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, .28);
+}
+.category-tile .tile-icon {
+  width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center;
+  background: var(--gold-soft); color: var(--ink); margin-bottom: .3rem;
+}
+.category-tile .tile-icon svg { width: 22px; height: 22px; }
+.category-grid .category-tile h3 { color: var(--ink); font-size: 1rem; min-height: 0; margin: 0; }
+.category-grid .category-tile p { color: #4c5563; font-size: .86rem; line-height: 1.45; margin: 0; }
+.category-tile:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+@media (max-width: 640px) {
+  .category-grid { grid-template-columns: repeat(2, 1fr); gap: .65rem; }
+  .category-grid .category-tile { padding: .9rem .8rem; }
+  .category-grid .category-tile h3 { font-size: .94rem; }
+  .category-grid .category-tile p { font-size: .8rem; }
+}
+
 /* ---------- topic cards ---------- */
 .topics-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.1rem; }
 .topic-card {
