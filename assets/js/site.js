@@ -186,7 +186,7 @@
       sessionStorage.setItem("lb-trans-note", "1");
       var tnote = document.createElement("div");
       tnote.className = "trans-note";
-      tnote.textContent = "Translating this page \u2014 scroll down and each section flips over as you go.";
+      tnote.textContent = "Machine translation \u2014 scroll down and each section flips over as you go. Translations can contain errors; the English text controls.";
       document.body.appendChild(tnote);
       tnote.addEventListener("click", function () { tnote.remove(); });
       setTimeout(function () { tnote.classList.add("show"); }, 800);
